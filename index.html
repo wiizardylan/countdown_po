@@ -82,7 +82,7 @@ body{
   .clues{
     position: relative;
     text-align: left;
-    width: 300px;
+    width: 350px;
     height: 100px;
     display: flex;
     flex-direction: row;
@@ -90,7 +90,7 @@ body{
   }
 
   .cluetext{
-    width: 180px;
+    width: auto;
   }
 
   .clue{
@@ -101,6 +101,7 @@ body{
 
     .anim {
       position: absolute;
+      padding-top: 10px;
       overflow: hidden;
       z-index: 1;
       animation: floatingAnim 5s linear infinite;
@@ -146,6 +147,16 @@ body{
     }
   
     @media (min-width: 460px){
+
+      .clues{
+        position: relative;
+        text-align: left;
+        width: 500px;
+        height: 100px;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+      }
      
       p2{
         font-size: 18px;
@@ -535,7 +546,7 @@ var x = setInterval(function() {
   <div class="cluetext"> <p2> You have collected these clues: <br>
    Vous avez découvert ces indices: <br></p2> </div>
     <div class="clue">
-    <p2 class="anim"> <br> <b>TORONTO</b></p2>
+    <p2 class="anim"> <b>TORONTO</b></p2>
     </div>
 </div>
 
