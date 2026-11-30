@@ -21,19 +21,32 @@ p {
   text-align: center;
   font-size: 40px;
   margin-top: 0px;
+  margin-bottom: 0px;
   font-family: "slice";
   line-height: 1.5;
   color: #0a6499;
 }
+
+p2 {
+  grid-row-start: 1;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 0px;
+  font-family: "Poppins";
+  line-height: 1.5;
+  color: #0a6499;
+} 
+
 body{
     background-color: #ece8e4;
 }
 
 #gameButton{
     filter: 'url(#melt-filter)';
+    font-size: 18px;
     grid-row-start: 2;
     text-align: center;
-    width: 150px;
+    width: 200px;
     height: auto;
     border-radius: 2px;
     border: 1px solid #0a6499;
@@ -56,7 +69,7 @@ body{
     justify-content: center;
     align-items: center;
     text-align: center;
-    row-gap: 10px;
+    row-gap: 20px;
     grid-template-rows: 1fr 1fr;
     top:0;
     bottom: 0;
@@ -66,7 +79,83 @@ body{
     height: 50%;
     margin: auto;
 }
-</style>
+  .clues{
+    position: relative;
+    text-align: left;
+    width: 300px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .cluetext{
+    width: 180px;
+  }
+
+  .clue{
+    position:relative;
+    flex-grow: 2;
+    z-index: 1;
+  }
+
+    .anim {
+      position: absolute;
+      overflow: hidden;
+      z-index: 1;
+      animation: floatingAnim 5s linear infinite;
+    }
+
+    .anim2 {
+      position: absolute;
+      overflow: hidden;
+      z-index: 1;
+      animation: floatingAnim2 5s linear infinite;
+    } 
+   
+    .anim:hover, .anim:focus {
+      animation-play-state: paused;
+    }
+    
+    .anim2:hover, .anim2:focus {
+      animation-play-state: paused;
+    }
+    
+    @keyframes floatingAnim {
+        0% { left: 5px; top: 0px; }
+        12% { left: 3px; top: 3px; }
+        25% { left: 0px; top: 5px; }
+        38% { left: -3px; top: 3px; }
+        50% { left: -5px; top: 0px; }
+        62% { left: -3px; top: -3px; }
+        75% { left: 0px; top: -5px; }
+        87% { left: 3px; top: -3px; }
+        100% { left: 5px; top: 0px; }
+    }
+    
+     @keyframes floatingAnim2 {
+        0% { left: 0px; top: 5px; }
+        12% { left: 3px; top: 3px; }
+        25% { left: 5px; top: 0px; }
+        38% { left: 3px; top: -3px; }
+        50% { left: 0px; top: -5px; }
+        62% { left: -3px; top: -3px; }
+        75% { left: -5px; top: 0px; }
+        87% { left: -3px; top: 3px; }
+        100% { left: 0px; top: 5px; }
+    }
+  
+    @media (min-width: 460px){
+     
+      p2{
+        font-size: 18px;
+      } 
+      
+      .cluetext{
+          width: auto;
+        }
+    }
+    </style>
 </head>
 
 <script type="text/javascript">
@@ -442,12 +531,21 @@ var x = setInterval(function() {
 }, 1000);
 </script>
 
+<div class="clues">
+  <div class="cluetext"> <p2> You have collected these clues: <br>
+   Vous avez découvert ces indices: <br></p2> </div>
+    <div class="clue">
+    <p2 class="anim"> <br> <b>TORONTO</b></p2>
+    </div>
+</div>
+
+
 <button id="gameButton" onclick="window.location.href='gameindex.html'">
-  Looking for a clue? (EN)
+  Looking for a clue...? (EN)
 </button>
 
 <button id="gameButton" onclick="window.location.href='gameindexfr.html'">
-  Es-ce-que vous cherchez un indice? (FR)
+  Es-ce-que vous cherchez un indice...? (FR)
 </button>
 
 </div>
