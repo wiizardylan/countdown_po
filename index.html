@@ -83,19 +83,24 @@ body{
     position: relative;
     text-align: left;
     width: 350px;
-    height: 100px;
+    height: 700px;
     display: flex;
-    flex-direction: row;
-    gap: 20px;
+    flex-direction: column;
+    /* gap: 20px; */
   }
 
   .cluetext{
     width: auto;
+    align-self: center;
   }
 
   .clue{
     position:relative;
-    flex-grow: 2;
+    text-align: center;
+    height: 50px;
+    width: 25%;
+    align-self: center;
+    /* flex-grow: 2; */
     z-index: 1;
   }
 
@@ -152,7 +157,7 @@ body{
         position: relative;
         text-align: left;
         width: 500px;
-        height: 100px;
+        height: 300px;
         display: flex;
         flex-direction: row;
         gap: 20px;
@@ -546,17 +551,29 @@ var x = setInterval(function() {
   <div class="cluetext"> <p2> You have collected these clues: <br>
    Vous avez découvert ces indices: <br></p2> </div>
     <div class="clue">
-    <p2 class="anim"> <b>TORONTO</b></p2>
+      <p2 class="anim"> 
+        <b>TORONTO</b>
+      </p2>
+    </div>
+    <div class="clue">
+      <p2 class="anim2">
+        <b>FEBRUARY</b>
+      </p2> 
+    </div>
+    <div class="clue">
+      <p2 class="anim">
+        <b>FÉVRIER</b>
+      </p2>
     </div>
 </div>
 
 
 <button id="gameButton" onclick="window.location.href='game2index.html'">
-  Looking for a clue...again? (EN)
+  Looking for one last clue...? (EN)
 </button>
 
-<button id="gameButton" onclick="window.location.href='game2indexFR.html'">
-  Es-ce-que vous cherchez un indice...encore? (FR)
+<button id="gameButton" onclick="window.location.href='game2indexfr.html'">
+  Vous cherchez la dernière indice...? (FR)
 </button>
 
 </div>
