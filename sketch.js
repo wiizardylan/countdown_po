@@ -22,12 +22,12 @@ let board = [];
 
 // Loading the image
 function preload() {
-  source = loadImage("olympicrings2.png");
+  source = loadImage("olympicrings2_2.png");
 }
 
 function setup() {
     cnvContainer = select(".container")
-    let cnv = createCanvas(400, 400);
+    let cnv = createCanvas(600, 600);
     cnv.parent(cnvContainer)
 
     cnvContainer.center("horizontal")

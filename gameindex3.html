@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
     <link rel="stylesheet" type="text/css" href="style.css">
@@ -9,7 +10,7 @@
       @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
 
       .container {
-        width: 45%;
+        width: 80%;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -17,6 +18,11 @@
         padding-top: 20px;
       }
       
+      .puzzledir{
+        margin-top: auto;
+        width: 70%;
+      }
+
       html, body {
         margin: 0;
         padding: 0;
@@ -32,7 +38,7 @@
       }
 
       h1 {
-      font-size: 2.4rem;
+      font-size: 2.5rem;
       margin-bottom: 10px;
       margin-top: 20px;
       text-align: center;
@@ -58,7 +64,7 @@
       #Message-Container {
         visibility: hidden; 
         color: rgb(236, 232, 229);
-        width: 100%;
+        width: 80%;
         height: 100vh;
         position: fixed;
         top: 0;
@@ -81,21 +87,75 @@
         margin-left: -200px;
         margin-top: -150px;
     }
+
+      #largescreen {
+          display: none;
+        }
+
+      #smallscreen {
+        display: block;
+      }
       
+    @media  (min-width: 460px){
+
+       h1 {
+        font-size: 2.4rem;
+        margin-bottom: 10px;
+        margin-top: 20px;
+        text-align: center;
+        font-family: "slice", sans-serif;
+        font-weight: 20;
+        color: rgb(236, 232, 229);
+      }
+
+      p {
+        font-size: 0.7rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+        p1 {
+        font-size: 0.7rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+        .puzzledir{
+          width: 70%;
+        }
+
+        #smallscreen {
+          display: none;
+        }
+
+        #largescreen {
+          display: block;
+        }
+
+    }
+
     </style>
   </head>
   <body>
     <div class="container">
       <h1>Slide Puzzle</h1>
-      <div>
+      <div id="largescreen">
+          <script src="tile.js"></script>
+          <script src="sketch2_small.js"></script>
+
+      </div>
+
+      <div id="smallscreen">
           <script src="tile.js"></script>
           <script src="sketch.js"></script>
 
       </div>
 
-      <div> 
+      <div class="puzzledir"> 
         <p>Move the tiles to reconstruct the image and reveal the last clue!
-          <br>  <br>
+          <br>  
           Send a screenshot of the solution to <b>(647) 691-5337</b> by SMS before <b>12 PM EST TOMORROW</b> to participate in the final prize draw :~)
         </p> 
       </div>
