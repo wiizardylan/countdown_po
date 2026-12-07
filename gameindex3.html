@@ -6,11 +6,15 @@
     <link rel="stylesheet" type="text/css" href="style.css">
     <meta charset="utf-8" />
     <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
       .container {
+        width: 45%;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        padding-top: 20px;
       }
       
       html, body {
@@ -28,7 +32,7 @@
       }
 
       h1 {
-      font-size: 2rem;
+      font-size: 2.4rem;
       margin-bottom: 10px;
       margin-top: 20px;
       text-align: center;
@@ -36,6 +40,47 @@
       font-weight: 20;
       color: rgb(236, 232, 229);
       }
+
+      p {
+        font-size: 0.8rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+        p1 {
+        font-size: 0.8rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+      #Message-Container {
+        visibility: hidden; 
+        color: rgb(236, 232, 229);
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        padding: 20px;
+        background-color: rgb(10, 100, 153);
+        z-index: 1;
+      }
+
+      #Message-Container #message {
+        display: flex;
+        flex-direction: column;
+        width: 400px;
+        height: 300px;
+        position: fixed;
+        top: 20%;
+        left: 50%;
+        margin-left: -200px;
+        margin-top: -150px;
+    }
       
     </style>
   </head>
@@ -45,9 +90,32 @@
       <div>
           <script src="tile.js"></script>
           <script src="sketch.js"></script>
+
       </div>
-        
+
+      <div> 
+        <p>Move the tiles to reconstruct the image and reveal the last clue!
+          <br>  <br>
+          Send a screenshot of the solution to <b>(647) 691-5337</b> by SMS before <b>12 PM EST TOMORROW</b> to participate in the final prize draw :~)
+        </p> 
+      </div>
+
+    <div id="Message-Container">
+      <div id="message">
+        <h1>Congratulations!</h1>
+        <p>You have completed the final puzzle, and revealed the last clue! </p>
+        <div>
+          <img src="olympicrings.png" alt="olympic rings" width="400" height="200">
+        </div>
+        <p1> Send this clue to <b>(647) 691-5337</b> via text message before 12 PM EST TOMORROW</b> to be entered in a draw to win <b>two movie tickets</b> to a movie of your choice! Winner to be revealed tomorrow at 1 PM EST! </p1>
+          <p> Come back on December 14th to see the clues all put together ;~)</p> 
+        <!-- <p id="moves"></p> -->
+        <input id="okBtn" type="button" onclick="window.location.href='index.html'" value="Return Home"/>
+      </div>
     </div>
+
+    </div>
+
    
   </body>
 </html>

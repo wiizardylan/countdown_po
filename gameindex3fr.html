@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 20px;
+      }
+      
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+
+      canvas {
+        display: block;
+      }
+
+      @font-face { 
+      font-family: "slice"; 
+      src: url("ROBOTOP.ttf") format("truetype");
+      }
+
+      h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+      margin-top: 20px;
+      text-align: center;
+      font-family: "slice", sans-serif;
+      font-weight: 20;
+      color: rgb(236, 232, 229);
+      }
+
+      p {
+        font-size: 0.7rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+        p1 {
+        font-size: 0.7rem;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        color: rgb(236, 232, 229);
+        }
+
+      #Message-Container {
+        visibility: hidden; 
+        color: rgb(236, 232, 229);
+        display: block;
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        padding-top: 20px;
+        background-color: rgb(10, 100, 153);
+        z-index: 1;
+      }
+
+      #Message-Container #message {
+        width: 400px;
+        height: 300px;
+        position: fixed;
+        top: 20%;
+        left: 50%;
+        margin-left: -200px;
+        margin-top: -150px;
+    }
+      
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Slide Puzzle</h1>
+      <div>
+          <script src="tile.js"></script>
+          <script src="sketch.js"></script>
+
+          <p>Déplacez les tuiles pour reconstituer l'image et révéler le dernier indice ! 
+            <br>  <br>
+            Envoyez un screenshot du solution au <b>(647) 691-5337</b> par SMS avant <b>12 PM EST DEMAIN</b> pour participer au final tirage au sort :~) 
+          </p>
+      </div>
+
+
+    <div id="Message-Container">
+      <div id="message">
+        <h1>Félicitations!</h1>
+        <p>Vous avez terminé le puzzle final et révélé le dernier indice !  </p>
+        <div>
+          <img src="olympicrings.png" alt="olympic rings" width="400" height="200">
+        </div>
+        <p> Envoyez un screenshot de ce message au <b>(647) 691-5337</b> par SMS avant midi EST DEMAIN</b> pour participer au final tirage au sort pour le chance de gagner <b>deux billets de cinéma</b> pour le film de votre choix ! Le gagnant sera révélé demain à 13h00 EST ! </p>
+          <p> Revenez le 14 décembre pour voir tous les indices rassemblés ;~)</p> 
+
+        <!-- <p id="moves"></p> -->
+        <input id="okBtn" type="button" onclick="window.location.href='index.html'" value="Return Home"/>
+      </div>
+    </div>
+
+    </div>
+
+   
+  </body>
+</html>

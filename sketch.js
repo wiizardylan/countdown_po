@@ -122,9 +122,21 @@ function draw() {
   
   // If it is solved
   if (isSolved()) {
+    toggleVisablity("Message-Container");  
     console.log("SOLVED");
+    noLoop();
+    
+  } 
+  
+  function toggleVisablity(id) {
+    if (document.getElementById(id).style.visibility == "visible") {
+      document.getElementById(id).style.visibility = "hidden`";
+    } else {
+      document.getElementById(id).style.visibility = "visible";
+    }
   }
-}
+   
+  }
 
 // Check if solved
 function isSolved() {
