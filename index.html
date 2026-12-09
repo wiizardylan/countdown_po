@@ -104,6 +104,20 @@ body{
     z-index: 1;
   }
 
+    .cluesholder{
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      grid-gap: 20px;
+    }
+
+    .cluesholderitem{
+       height: 50px;
+        width: 25%;
+        text-align: center;
+        align-self: center;
+    }
+
     .anim {
       position: absolute;
       padding-top: 10px;
@@ -550,24 +564,42 @@ var x = setInterval(function() {
 <div class="clues">
   <div class="cluetext"> <p2> You have collected these clues: <br>
    Vous avez découvert ces indices: <br></p2> </div>
-    <div class="clue">
-      <p2 class="anim"> 
-        <b>TORONTO</b>
-      </p2>
-    </div>
-    <div class="clue">
-      <p2 class="anim2">
-        <b>FEBRUARY</b>
-      </p2> 
-    </div>
-    <div class="clue">
-      <p2 class="anim">
-        <b>FÉVRIER</b>
-      </p2>
-    </div>
+   <div class="cluesholder">
+
+    <div class="cluesholderitem">
+        <div class="clue">
+          <p2 class="anim"> 
+            <b>TORONTO</b>
+          </p2>
+        </div>
+        <div class="clue">
+          <p2 class="anim2">
+            <b>FEBRUARY</b>
+          </p2> 
+        </div>
+        <div class="clue">
+          <p2 class="anim">
+            <b>FÉVRIER</b>
+          </p2>
+        </div>
+      </div>
+      <div class="cluesholderitem">
+        <div class="clue">
+          <p2 class="anim2"> 
+            <b>OLYMPICS</b>
+          </p2>
+        </div>
+        <div class="clue">
+          <p2 class="anim"> 
+            <b>OLYMPIQUES</b>
+          </p2>
+        </div>
+      </div>
+
+   </div>
 </div>
 
-
+<!--
 <button id="gameButton" onclick="window.location.href='gameindex3.html'">
   Looking for one last clue...? (EN)
 </button>
@@ -575,6 +607,7 @@ var x = setInterval(function() {
 <button id="gameButton" onclick="window.location.href='gameindex3fr.html'">
   Vous cherchez la dernière indice...? (FR)
 </button>
+-->
 
 </div>
 
